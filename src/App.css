@@ -1,0 +1,45 @@
+.app {
+  width: 100%;
+  min-height: 100vh;
+  position: relative;
+}
+
+.footer {
+  padding: 60px 20px;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(10px);
+}
+
+.footer-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  color: white;
+  font-size: 18px;
+  font-weight: 300;
+}
+
+.heart-icon,
+.sparkle-icon {
+  width: 24px;
+  height: 24px;
+  color: #ff6b9d;
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.sparkle-icon {
+  color: #ffd700;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.2);
+    opacity: 0.8;
+  }
+}

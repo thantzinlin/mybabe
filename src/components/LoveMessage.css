@@ -1,0 +1,47 @@
+.love-message {
+  padding: 100px 20px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+}
+
+.message-container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.message-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(20px);
+  border-radius: 30px;
+  padding: 60px 40px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.message-title {
+  font-size: clamp(2rem, 5vw, 3rem);
+  color: white;
+  text-align: center;
+  margin-bottom: 40px;
+  font-weight: 600;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+.message-content {
+  color: white;
+  font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+  line-height: 1.8;
+  font-weight: 300;
+}
+
+.message-content p {
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.message-signature {
+  font-size: clamp(1.3rem, 3vw, 1.6rem);
+  font-style: italic;
+  margin-top: 40px;
+  font-weight: 400;
+}
